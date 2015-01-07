@@ -3,7 +3,10 @@
 ## Table of Contents
   * [Architecture](#architecture)
     * [Models] (#models)
+      * [Message](#message-model)
       * [User](#user-model)
+        * [Receiver](#receiver-model)
+        * [Sender](#sender-model)
     * [Controllers](#controllers)
       * [Users](#users-controller)
     * [Views] (#views)
@@ -38,9 +41,13 @@
 
 ###### Receiver Model
 
+Subclass of `User`
+
 * messages (received)
 
 ###### Sender Model
+
+Subclass or `User`
 
 * public_key
 * messages (sent)
