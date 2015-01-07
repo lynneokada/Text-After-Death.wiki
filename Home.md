@@ -7,8 +7,11 @@
       * [User](#user-model)
         * [Receiver](#receiver-model)
         * [Sender](#sender-model)
+      * [Session](#session-model)
     * [Controllers](#controllers)
+      * [Messages](#messages-controller)
       * [Users](#users-controller)
+      * [Sessions](#sessions-controller)
     * [Views] (#views)
       * [Static](#static-views)
         * [Home](#home-view)]
@@ -28,6 +31,7 @@
 
 ##### Message Model
 
+* message_id
 * public_key
 * content
 * date (to send)
@@ -35,6 +39,7 @@
 
 ##### User Model
 
+* user_id
 * name
 * email
 * password
@@ -43,26 +48,35 @@
 
 Subclass of `User`
 
+* phone_number
 * messages (received)
 
 ###### Sender Model
 
-Subclass or `User`
+Subclass of `User`
 
 * public_key
-* messages (sent)
+* messages (scheduled/sent)
 
 #####
 
 #### Controllers
 
+##### Messages Controller
+
 ##### Users Controller
+
+##### Sessions Controller
 
 #### Views
 
 ##### Static Views
 
 ###### Home
+###### Login
+###### Signup
+
+##### Messages View
 
 ##### Users View
 
@@ -74,7 +88,9 @@ Subclass or `User`
 
 * `_footer.html.erb`
 * `_header.html.erb`
-* `_messages.html.erb`
+* `_messages_scheduled.html.erb`
+* `_messages_sent.html.erb`
+* `_messages_received.html.erb`
 * `_shim.html.erb` (for IE)
 
 ##### Sessions View
