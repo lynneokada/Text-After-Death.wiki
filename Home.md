@@ -14,7 +14,11 @@
       * [Sessions](#sessions-controller)
     * [Views] (#views)
       * [Static](#static-views)
-        * [Home](#home-view)]
+        * [Home](#home-view)
+        * [Login](#login-view)
+        * [Signup](#signup-view)
+      * [Messages](#messages-view)
+      * [Users](#users-view)
       * [Sessions](#sessions-view)
       * [Layout](#layout-view)
         * [Layout Partials](#layout-partials)
