@@ -1,3 +1,76 @@
-Welcome to the Text-After-Death wiki!
+# Welcome to the Text After Death  Wiki!
 
-### Models
+## Table of Contents
+  * [Architecture](#architecture)
+    * [Models] (#models)
+      * [User](#user-model)
+    * [Controllers](#controllers)
+      * [Users](#users-controller)
+    * [Views] (#views)
+      * [Static](#static-views)
+        * [Home](#home-view)]
+      * [Sessions](#sessions-view)
+      * [Layout](#layout-view)
+        * [Layout Partials](#layout-partials)
+      * [Shared Partials](#shared-partials)
+    * [Relationships] (#relationships)
+      * [User](#user-relationships)
+    * [Routes] (#routes)
+
+---
+
+### Architecture
+
+#### Models
+
+##### User Model
+
+* name
+
+#### Controllers
+
+##### Users Controller
+
+#### Views
+
+##### Static Views
+
+###### Home
+
+##### Users View
+
+##### Layout View
+
+* `application.html.erb`
+
+###### Layout Partials
+
+* `_footer.html.erb`
+* `_header.html.erb`
+* `_messages.html.erb`
+* `_shim.html.erb` (for IE)
+
+##### Sessions View
+
+* `new.html.erb` (log in)
+
+##### Shared Partials
+
+* `_error_messages.html.erb`
+* `_user_info.html.erb`
+
+#### Relationships
+
+##### User Relationships
+
+#### Routes
+
+* root 'static_pages#home'
+* get 'signup'  => 'users#new'
+* get 'login'   => 'sessions#new'
+* post 'login'   => 'sessions#create'
+* delete 'logout'  => 'sessions#destroy'
+
+* resources :users
+
+[Back to top ^](#)
