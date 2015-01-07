@@ -25,6 +25,7 @@
       * [Shared Partials](#shared-partials)
     * [Relationships] (#relationships)
       * [User](#user-relationships)
+        * [Receiver](#receiver-relationships)
     * [Routes] (#routes)
 
 ---
@@ -40,6 +41,7 @@
 * content
 * date (to send)
 * receivers
+* user_id
 
 ##### User Model
 
