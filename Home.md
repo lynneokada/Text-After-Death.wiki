@@ -121,13 +121,13 @@ has_many messages through senders
 
 #### Routes
 
-* root 'static_pages#home'
-* get 'signup'  => 'users#new'
-* get 'login'   => 'sessions#new'
-* post 'login'   => 'sessions#create'
-* delete 'logout'  => 'sessions#destroy'
+* `root 'static_pages#home'`
+* `get 'signup'  => 'users#new'`
+* `get 'login'   => 'sessions#new'`
+* `post 'login'   => 'sessions#create'`
+* `delete 'logout'  => 'sessions#destroy'`
 
-* resources :messages
-* resources :users
+* `resources :messages`
+* `resources :users`
 
 [Back to top ^](#)
