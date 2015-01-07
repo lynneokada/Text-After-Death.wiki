@@ -53,14 +53,15 @@
 Subclass of `User`
 
 * phone_number
-* messages (received)
+* messages through sender
+* senders
 
 ###### Sender Model
 
 Subclass of `User`
 
 * public_key
-* messages (scheduled/sent)
+* messages
 
 #####
 
@@ -110,6 +111,12 @@ Subclass of `User`
 
 ##### User Relationships
 
+##### Receiver Relationships
+
+has_many messages through senders
+
+###### Sender Relationships
+
 #### Routes
 
 * root 'static_pages#home'
@@ -118,6 +125,7 @@ Subclass of `User`
 * post 'login'   => 'sessions#create'
 * delete 'logout'  => 'sessions#destroy'
 
+* resources :messages
 * resources :users
 
 [Back to top ^](#)
