@@ -23,9 +23,29 @@
 
 #### Models
 
+##### Message Model
+
+* public_key
+* content
+* date (to send)
+* receivers
+
 ##### User Model
 
 * name
+* email
+* password
+
+###### Receiver Model
+
+* messages (received)
+
+###### Sender Model
+
+* public_key
+* messages (sent)
+
+#####
 
 #### Controllers
 
